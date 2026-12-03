@@ -1,0 +1,134 @@
+# ❤️ AI-Based Cardiovascular Disease Prediction Using Comparative Machine Learning
+
+## 📌 Project Overview
+
+Cardiovascular diseases are among the major causes of mortality worldwide. Early identification of potential risk factors can support timely medical assessment and preventive healthcare planning.
+
+This project develops a machine learning-based classification system to predict the likelihood of cardiovascular disease using patient health records and clinical parameters.
+
+Four different classification algorithms are implemented and compared to identify the model that provides the most suitable classification performance.
+
+## 🎯 Project Objectives
+
+- Analyze patient health records and identify cardiovascular risk factors.
+- Perform data cleaning and preprocessing.
+- Apply feature encoding and feature scaling.
+- Implement four machine learning classification algorithms.
+- Evaluate models using Accuracy, Precision, Recall, F1-Score and Confusion Matrix.
+- Compare model performance and identify the best-performing algorithm.
+- Analyze the strengths and limitations of different classification techniques.
+
+## 🧠 Machine Learning Algorithms
+
+The following four algorithms are implemented:
+
+1. **Decision Tree Classifier** – Uses decision rules to classify patient records.
+2. **Naive Bayes Classifier** – Uses probability-based classification.
+3. **K-Nearest Neighbors (KNN)** – Classifies records based on their nearest data points.
+4. **Artificial Neural Network (ANN)** – Learns complex patterns from patient health data.
+
+## 📊 Dataset
+
+**Dataset:** Cardiovascular Disease Dataset
+
+**Source:** Kaggle
+
+Dataset Link: https://www.kaggle.com/datasets/sulianova/cardiovascular-disease-dataset
+
+The dataset contains patient health information and clinical parameters such as:
+
+- Age
+- Gender
+- Height and Weight
+- Systolic and Diastolic Blood Pressure
+- Cholesterol
+- Glucose
+- Smoking
+- Alcohol Consumption
+- Physical Activity
+
+**Target Variable:** Cardiovascular Disease (Disease / No Disease)
+
+## ⚙️ Technologies Used
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- Jupyter Notebook / Kaggle
+
+## 🔄 Project Workflow
+
+1. Dataset collection
+2. Data exploration and analysis
+3. Data cleaning and preprocessing
+4. Feature encoding and scaling
+5. Train-test data splitting
+6. Model training
+7. Prediction and testing
+8. Performance evaluation
+9. Comparative analysis
+10. Best-model identification
+
+## 📈 Model Performance Comparison
+
+The following results were obtained during model evaluation:
+
+| Algorithm | Accuracy | Precision | Recall | F1-Score |
+|---|---:|---:|---:|---:|
+| Decision Tree | 72.83% | 74.41% | 68.71% | 71.45% |
+| Naive Bayes | 68.99% | 74.18% | 57.23% | 64.61% |
+| KNN | 69.16% | 69.42% | 67.31% | 68.35% |
+| ANN | **73.28%** | **75.46%** | 68.17% | **71.63%** |
+
+### 🏆 Best Performing Model
+
+The Artificial Neural Network (ANN) achieved the highest accuracy of **73.28%** among the four evaluated algorithms.
+
+It also achieved the highest precision and F1-score in this experiment.
+
+## 📁 Project Structure
+
+```text
+Cardiovascular-Disease-Prediction/
+│
+├── cardiovascular-disease-prediction-comparative-ml.ipynb
+│
+└── README.md
+```
+
+## 🚀 How to Run the Project
+
+1. Clone this repository:
+
+```bash
+git clone https://github.com/KESZITO/Cardiovascular-Disease-Prediction.git
+```
+
+2. Open the project folder.
+3. Open the Jupyter Notebook or upload the notebook to Google Colab.
+4. Download or connect the required dataset.
+5. Configure the dataset path.
+6. Execute the notebook cells sequentially to reproduce the analysis and results.
+
+## ⚠️ Limitations
+
+- Model performance depends on the quality and representativeness of the dataset.
+- Prediction accuracy does not guarantee reliable clinical outcomes.
+- The models require further validation on independent clinical datasets.
+- This project is intended for academic and educational purposes and is not a substitute for professional medical diagnosis.
+
+## 👨‍💻 Project Information
+
+**Project Title:** AI-Based Cardiovascular Disease Prediction Using Comparative Machine Learning and Neural Network Classification
+
+**GitHub Repository:** https://github.com/KESZITO/Cardiovascular-Disease-Prediction
+
+**Developer:** KESZITO
+
+---
+
+⭐ If you find this project useful, consider giving the repository a star!
+
